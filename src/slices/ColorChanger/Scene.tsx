@@ -81,7 +81,11 @@ export function Scene({ selectedTextureId, onAnimationComplete }: SceneProps) {
   )?.knobColor;
 
   return (
-    <Stage environment={"city"} intensity={0.05} shadows="contact">
+    <Stage
+      environment={{ files: "/hdr/studio-small.hdr" }}
+      intensity={0.05}
+      shadows="contact"
+    >
       <group ref={keyboardRef}>
         <Keyboard
           keycapMaterial={materials[currentTextureId]}

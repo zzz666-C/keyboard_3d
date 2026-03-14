@@ -103,7 +103,7 @@ const SharedCanvas = ({ color }: SharedCanvasProps) => {
           adjustCamera
           intensity={0.5}
           shadows={"contact"}
-          environment="city"
+          environment={{ files: "/hdr/studio-small.hdr" }}
         >
           <Switch
             rotation={[0, Math.PI / 4, 0]}

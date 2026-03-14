@@ -3,7 +3,7 @@ import { asText } from "@prismicio/client";
 import { NextRequest, NextResponse } from "next/server";
 import Stripe from "stripe";
 
-const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
+const stripe = new Stripe(process.env.STRIPE_SECRET_KEY || "dummy_secret_key", {
   apiVersion: "2025-07-30.basil",
 });
 
